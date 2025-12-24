@@ -1,0 +1,6 @@
+@SupportTicketsVectorApi_HostAddress = http://localhost:5228
+
+GET {{SupportTicketsVectorApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
